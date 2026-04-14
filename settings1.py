@@ -1,0 +1,11 @@
+mp = {'usd': 1, 'eur': 2, 'btc': 4, 'usdt': 3, 'ltc': 8, 'eth': 5, 'nxt': 7, 'xrp': 6, 'dsh': 10, 'nmc': 11, 'ppc': 12, 'xmr': 9, 'zec': 13}
+#additions?: xpm, namecoin, feathercoin, vn, monero, doge, yen renmini, russian roubles, chinese yen, brittish pounds, ethereum classic, look into dash/dsh confusion
+exchanges = ['fine', 'btce', 'yobi']
+intervals = {'fine': {'calls': 60, 'time': 60}, 'yobi': {'calls': 1, 'time': 2}, 'btce': {'calls': 1, 'time': 2}}
+
+md = {'yobi': {'pairs': {}, 'currencies': {'btc': {'fee': 0.0005}, 'ltc': {'fee': 0.002}, 'nmc': {'fee': 0.002}, 'ppc': {'fee': 0.2}, 'eth': {'fee': 0.005}}}, 
+	'fine': {'pairs': {}, 'currencies': {'btc': {'fee': 0.0005}, 'ltc': {'fee': 0.0005}, 'eth': {'fee': 0.0005}, 'nmc': {'fee': 0.0005}, 'ppc': {'fee': 0.0005}, 'zec': {'fee': 0.0005}}}, 'btce': {'pairs': {}, 'currencies': {'btc': {'fee': 0.001}, 'ltc': {'fee': 0.001}, 'eth': {'fee': 0.01}, 'nmc': {'fee': 0.1}, 'ppc': {'fee': 0.1}, 'dsh': {'fee': 0.01}}}}
+cd = {'yobi': {'currencies': {}, 'pairs': {}},
+	'fine': {'currencies': {'btc': {'full': 'bitcoin'}, 'ltc': {'full': 'litecoin'}, 'eth': {'full': 'ethereum'}, 'xmr': {'full': 'monero'}, 'zec': {'full': 'zcash'}}, 'pairs': {}}, 'btce': {'currencies': {}, 'pairs': {}}}
+ed = {'yobi': {'key': '34C6EF9DCCA27B12FCEB6FD51D903835', 'secret': 'fe95bbb964d4abdc1bb0ec7e661c3a9e'}, 'fine': {'key': 'Q1ggjTXholQnHk92VCzoU7rUQd5cF4vTRV5xKDdbDLB', 'secret': 'xIrFGN87VX7n6Eu7ZZsdg3VQ0mAOCV61rNnCI6GkxiU'}, 'btce': {'key': 'SM13RQUK-WZWOL366-3ZZ2X8VH-MG1DULL9-0EWHVZYT', 'secret': '239c8284e21700b0e7b9957ad7d82bf26bca55734b58418ce74eddc3e7555aa0'}}
+dbtimers = {'ranges' : ['h', 'q', 'd', 'w', 'm', 'y', 'r', 'r'], 'time': [(60*60), (6*60*60), (24*60*60), (7*24*60*60), (30*24*60*60), (365*24*60*60), (100*365*24*60*60), (100*365*24*60*60)], 'resolution': [(2), (10), (30), (60*2), (60*10), (60*60), (60*60*6), (60*60*6)], 'update': [(0), (60*10), (60*60), (60*60*6), (60*60*24), (60*60*24*7), (60*60*24*30), (60*60*24*365), (60*60*24*365)], 'percentages': [1.002, 1.006, 1.012, 1.042, 1.084, 1.504, 2.008, 2.008]}
